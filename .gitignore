@@ -5,6 +5,18 @@
 __pycache__/
 .venv/
 
-# Generated SSC source material and pipeline outputs stay local.
-# The notebooks regenerate these from official sources.
-data/
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Preserve local source material, derived data, databases, and backups outside Git.
+/data/
+/.local-backups/
+
+# Verified screenshots containing source excerpts stay local pending rights review.
+/docs/screenshots/local/

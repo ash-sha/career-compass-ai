@@ -1,0 +1,14 @@
+[
+  {"id":"data_exact","title":"Data Scientist","description":"Build machine learning for clinical data and predictive models with Python and SQL.","required_skills":"Python and SQL","required_qualifications":"MSc","experience":"Three years","location":"London"},
+  {"id":"ml_exact","title":"Machine Learning Engineer","description":"Deploy machine learning models using Python and test their reliability.","required_skills":"Python","required_qualifications":"MSc"},
+  {"id":"research_exact","title":"Research Fellow","description":"Research clinical natural language processing to model clinical outcomes with Python.","required_skills":"Python","experience":"Three years"},
+  {"id":"unconventional","title":"Clinical Outcomes Modeller","description":"Develop patient risk prediction using machine learning and statistical models. Build Python pipelines for clinical data.","required_skills":"Python","required_qualifications":"MSc"},
+  {"id":"description_only","title":"Research Systems Specialist","description":"Design and evaluate natural language processing algorithms for clinical data, using Python and SQL.","required_skills":"Python and SQL"},
+  {"id":"title_only","title":"Data Analyst","location":"Cambridge"},
+  {"id":"administrative","title":"Data and Records Administrator","description":"Enter data from invoices, coordinate filing, and respond to routine administrative requests."},
+  {"id":"physical_research","title":"Research Assistant in Marine Taxonomy","description":"Classify marine specimens by morphology and catalogue physical collections. No predictive modelling.","required_qualifications":"BSc in marine biology"},
+  {"id":"incidental","title":"Office Manager","description":"Organize the office, maintain data, and book visiting researchers. Manage Python-themed social events."},
+  {"id":"unrelated_qualification","title":"Senior Legal Counsel","description":"Provide legal advice for employment cases and write regulatory policies.","required_qualifications":"Practising solicitor licence","experience":"Eight years"},
+  {"id":"misleading_title","title":"Research Scientist","description":"Maintain a textile laboratory and prepare dye compounds. Daily wet laboratory work.","required_qualifications":"PhD in textile chemistry","experience":"Eight years"},
+  {"id":"unknown","title":"Operations Officer"}
+]

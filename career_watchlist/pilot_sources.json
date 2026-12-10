@@ -1,0 +1,50 @@
+{
+  "watchlist": {
+    "name": "Research and AI pilot",
+    "preferences": {
+      "titles": ["Data Scientist", "Data Analyst", "AI Engineer", "Machine Learning Engineer", "Applied Scientist", "Research Scientist", "Research Fellow", "Research Assistant", "Research Associate", "KTP Associate", "Research Software Engineer", "Computational Scientist", "PhD researcher", "Funded doctoral studentship", "UKRI CDT opportunity", "Partner Scientist", "Distinguished Scientist"],
+      "countries": ["GB", "UK", "United Kingdom"],
+      "locations": ["United Kingdom", "London", "Glasgow", "Edinburgh", "Cambridge"],
+      "work_modes": ["Remote", "Hybrid"]
+    }
+  },
+  "sources": [
+    {
+      "employer": {"name": "Alan Turing Institute", "kind": "research", "country": "GB", "homepage": "https://www.turing.ac.uk/", "career_url": "https://portal.careers.turing.ac.uk/vacancies/vacancy-search-results.aspx"},
+      "configuration": {
+        "rows": ".vsr-job-big", "title": ".vsr-job__title a", "detail": ".vsr-job__title a",
+        "date_format": "day_month_year", "identifier_attribute": "href", "identifier_path_segment": 0,
+        "max_vacancies": 6, "max_details": 3,
+        "fields": {
+          "identifier": ".vsr-job__title a", "location": "[data-id=div_content_VacV_AllLocations]",
+          "deadline": "[data-id=div_content_VacV_AdvertisingEndDate]",
+          "department": "[data-id=div_content_VacV_IndustryID]",
+          "employment_type": "[data-id=div_content_VacV_VacancyTypeID]",
+          "publication_date": ".vsr-job__date-posted", "salary": "[data-id=div_content_VacV_DisplaySalary]",
+          "application": "a[href*='vacancy-apply.aspx']"
+        },
+        "detail_fields": {"description": "#li_VacV_Description"}
+      }
+    },
+    {
+      "employer": {"name": "University of Strathclyde", "kind": "university", "country": "GB", "homepage": "https://www.strath.ac.uk/", "career_url": "https://strathvacancies.engageats.co.uk/V2/Vacancy/"},
+      "configuration": {
+        "rows": "#searchResult-parent .ats-white-panel, #searchResult-parent .ats-gray-panel",
+        "title": ".ats-heading-font", "detail": "button.btn-search-results-view[data-param1]",
+        "detail_attribute": "data-param1", "identifier_attribute": "data-param1",
+        "application_attribute": "data-vacancyapplyurl", "date_format": "day_slash_month_year",
+        "max_vacancies": 10, "max_details": 2,
+        "fields": {"identifier": "button.btn-share-vacancy-share-modal[data-param1]",
+          "department": ".col-md-6:first-child .ats-normal-font",
+          "deadline": ".col-md-6 + .col-md-6 .ats-normal-font",
+          "publication_date": ".text-right .col", "description": ".ats-normal-font.col-12"},
+        "detail_fields": {"description": ".ats-normal-font.pb-3", "application": "button[data-vacancyapplyurl]"}
+      }
+    },
+    {"employer": {"name": "University of Edinburgh", "kind": "university", "country": "GB", "homepage": "https://www.ed.ac.uk/", "career_url": "https://www.ed.ac.uk/jobs"}},
+    {"employer": {"name": "UK Research and Innovation", "kind": "research", "country": "GB", "homepage": "https://www.ukri.org/", "career_url": "https://www.ukri.org/who-we-are/work-for-us/find-and-apply-for-a-job/"}},
+    {"employer": {"name": "EMBL-EBI", "kind": "research", "country": "GB", "homepage": "https://www.ebi.ac.uk/", "career_url": "https://www.ebi.ac.uk/careers/"}},
+    {"employer": {"name": "Google DeepMind", "kind": "company", "country": "GB", "homepage": "https://deepmind.google/", "career_url": "https://deepmind.google/careers/"}},
+    {"employer": {"name": "Microsoft", "kind": "company", "country": "US", "homepage": "https://www.microsoft.com/", "career_url": "https://careers.microsoft.com/v2/global/en/home.html"}}
+  ]
+}

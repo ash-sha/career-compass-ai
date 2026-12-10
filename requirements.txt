@@ -1,0 +1,6 @@
+# Local app with an approved recruitment database.
+fastapi==0.165.0
+pydantic==2.14.4
+uvicorn==0.54.0
+beautifulsoup4==4.13.4
+soupsieve==2.7

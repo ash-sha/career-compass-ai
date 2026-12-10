@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Watchlist · Career Compass AI</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/watchlist.js" defer></script>
+</head>
+<body class="watchlist-page">
+  <main class="view active watchlist-main">
+    <header class="page-intro">
+      <a class="watchlist-nav" href="/">← Government dashboard</a>
+      <h1>Career Watchlist</h1>
+      <p>Private local workspace for employers, collections and opportunity matches.</p>
+    </header>
+    <p class="organisation-brief" id="fixture-banner" hidden>Saved fixture demonstration. No employer website is contacted.</p>
+    <p id="watch-status" role="status" aria-live="polite"></p>
+    <div class="watchlist-columns">
+      <section aria-labelledby="lists-heading">
+        <h2 id="lists-heading">Watchlists</h2>
+        <label class="watch-label">Active watchlist <select id="watchlist-select"></select></label>
+        <button class="outline-button" id="new-watchlist" type="button">New watchlist</button>
+        <details id="preferences-panel">
+          <summary>Watchlist name and preferences</summary>
+          <form class="form-grid" id="watchlist-form">
+            <label>Name <input name="name" required maxlength="80"></label>
+            <label>Target titles <input name="titles" placeholder="Data Scientist, KTP Associate"></label>
+            <label>Skills <input name="skills" placeholder="Python, SQL"></label>
+            <label>Research interests <input name="research_interests" placeholder="Clinical NLP, computer vision"></label>
+            <label>Salary preferences <input name="salary" placeholder="Annual, GBP"></label>
+            <label>Research funding preferences <input name="funding" placeholder="UKRI, KTP"></label>
+            <label>Countries <input name="countries" placeholder="GB, IN"></label>
+            <label>Locations <input name="locations" placeholder="London, Chennai"></label>
+            <label>Employment types <input name="employment_types" placeholder="Full-time, contract"></label>
+            <label>Experience <input name="experience"></label>
+            <label>Remote work <input name="work_modes" placeholder="Remote, hybrid"></label>
+            <label>Qualifications <input name="qualifications"></label>
+            <label>Visa preferences <input name="visa"></label>
+            <label>Notification preferences <input name="notifications"></label>
+            <label>Title aliases (JSON) <textarea name="title_aliases" rows="3" spellcheck="false" placeholder='{"AI Engineer":["Artificial Intelligence Engineer"]}'></textarea></label>
+            <label>Career interest description <textarea name="interest_description" rows="3" maxlength="600" placeholder="Research roles applying machine learning to health data"></textarea></label>
+            <label>Relevance weights (JSON) <textarea name="weights" rows="4" spellcheck="false"></textarea></label>
+            <button type="button" class="outline-button" id="watch-role-presets">Add starter role families</button>
+            <button type="submit" class="primary-button">Save watchlist</button>
+          </form>
+          <p>Separate multiple values with commas. Visa and notification preferences are stored for reference.</p>
+        </details>
+        <div id="watch-members"></div>
+        <details id="daily-monitor">
+          <summary>Daily monitoring and notifications</summary>
+          <div class="watch-actions">
+            <button class="outline-button" type="button" id="monitor-refresh">Refresh overview</button>
+            <button class="outline-button" type="button" id="monitor-read-all">Mark all as read</button>
+          </div>
+          <div id="watch-daily"></div>
+          <details><summary>Reminder and digest preferences</summary>
+            <form id="monitor-preferences" class="form-grid">
+              <label>Notification relevance threshold <input type="number" name="minimum_score" min="0" max="100" required></label>
+              <label>Include review-recommended titles <input type="checkbox" name="review_titles"></label>
+              <label>Reminder days <input name="reminders" placeholder="7, 3, 1"></label>
+              <label>Digest timezone <input name="timezone" required placeholder="Asia/Kolkata"></label>
+              <label>Digest time <input type="time" name="digest_time" required></label>
+              <label>Save daily digest <input type="checkbox" name="digest_enabled"></label>
+              <button type="submit" class="primary-button">Save monitoring preferences</button>
+            </form>
+          </details>
+          <div id="watch-notifications"></div>
+        </details>
+        <h2>Vacancies</h2>
+        <button id="watch-embed" type="button" class="outline-button">Refresh local semantic matching</button>
+        <details id="career-filters"><summary>Filter opportunities</summary>
+          <div id="career-filter-controls" class="form-grid"></div>
+        </details>
+        <p id="career-result-count" aria-live="polite"></p>
+        <div id="watch-results"></div>
+      </section>
+      <section aria-labelledby="employer-heading">
+        <h2 id="employer-heading">Employers and sources</h2>
+        <details id="add-employer">
+          <summary>Add employer or another career page</summary>
+          <form class="form-grid" id="employer-form">
+            <label>Organisation name <input name="name" required maxlength="140"></label>
+            <label>Organisation type
+              <select name="kind"><option value="company">Company</option><option value="university">University</option>
+                <option value="research">Research organisation</option><option value="psu">PSU</option>
+                <option value="central_government">Central Government</option><option value="state_government">State Government</option>
+                <option value="autonomous">Autonomous institution</option></select>
+            </label>
+            <label>Country code <input name="country" required pattern="[A-Za-z]{2}" placeholder="GB"></label>
+            <label>Official homepage <input type="url" name="homepage" required></label>
+            <label>Official careers URL <input type="url" name="career_url" required></label>
+            <label>Collection frequency
+              <select name="interval_hours"><option value="24">Daily</option><option value="48">Every two days</option>
+                <option value="72">Every three days</option><option value="168">Weekly</option></select>
+            </label>
+            <label>Notes <input name="notes" maxlength="500"></label>
+            <label>Add to active watchlist <input type="checkbox" name="subscribe"></label>
+            <button type="submit" class="primary-button">Register source</button>
+          </form>
+        </details>
+        <details id="import-employer">
+          <summary>Import employers</summary>
+          <p><a href="/watchlist-employers.csv">Download CSV template</a></p>
+          <form class="form-grid" id="import-form">
+            <label>Format <select name="format"><option>csv</option><option>json</option></select></label>
+            <label>Choose file <input id="import-file" type="file" accept=".csv,.json,text/csv,application/json"></label>
+            <label>Paste or review import text <textarea name="text" rows="5" maxlength="100000" required></textarea></label>
+            <button type="submit" class="primary-button">Import employers</button>
+          </form>
+        </details>
+        <details id="source-monitor-panel">
+          <summary>Source monitoring and health</summary>
+          <div class="watch-actions">
+            <button class="outline-button" type="button" id="monitor-plan">Preview due sources</button>
+            <button class="outline-button" type="button" id="monitor-run">Run due sources now</button>
+          </div>
+          <div id="watch-monitor-sources"></div>
+        </details>
+        <div id="watch-sources"></div>
+      </section>
+    </div>
+    <dialog id="watch-dialog" class="content-dialog">
+      <div class="dialog-header"><h2 id="watch-dialog-title">Source details</h2><button type="button" id="watch-close" class="close-dialog" aria-label="Close details">×</button></div>
+      <div id="watch-dialog-body"></div>
+    </dialog>
+  </main>
+</body>
+</html>

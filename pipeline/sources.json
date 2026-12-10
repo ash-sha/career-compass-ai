@@ -1,0 +1,37 @@
+[
+  {
+    "source_key": "ssc",
+    "publisher_name": "Staff Selection Commission",
+    "department_name": "Department of Personnel and Training",
+    "government_type": "central",
+    "country_code": "IN",
+    "region": null,
+    "homepage_url": "https://ssc.gov.in/",
+    "listing_url": "https://ssc.gov.in/home/notice-board",
+    "source_type": "offline_snapshot",
+    "adapter_key": "ssc_snapshot",
+    "collection_interval_hours": null,
+    "timezone": "Asia/Kolkata",
+    "enabled": true,
+    "verification_status": "official_urls_verified",
+    "verified_on": "2026-12-09",
+    "notes": "This entry selects the manual offline adapter. An explicit bounded live command is also available. The public Notice Board includes results and administrative announcements. URLs in the snapshot remain historical observations."
+  },
+  {
+    "source_key": "tnpsc",
+    "publisher_name": "Tamil Nadu Public Service Commission",
+    "government_type": "state",
+    "country_code": "IN",
+    "region": "Tamil Nadu",
+    "homepage_url": "https://www.tnpsc.gov.in/",
+    "listing_url": "https://www.tnpsc.gov.in/English/Notification1.aspx",
+    "source_type": "html_listing",
+    "adapter_key": "tnpsc_notifications",
+    "collection_interval_hours": null,
+    "timezone": "Asia/Kolkata",
+    "enabled": true,
+    "verification_status": "official_urls_verified",
+    "verified_on": "2026-12-09",
+    "notes": "Manual collection from the verified official notification table. The proposed 48-hour interval remains inactive."
+  }
+]

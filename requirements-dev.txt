@@ -1,0 +1,5 @@
+# Tested document retrieval and verification tools.
+-r requirements.txt
+chromadb==1.5.9
+httpx2==2.16.2
+websocket-client==1.9.2

@@ -1,0 +1,802 @@
+{
+  "description": "Manually reviewed historical SSC sample for later extraction and rule tests. Values are assertions at the cited document version, not live recruitment status. Times are stored as printed local times with timezone unset. A verified status confirms what the cited page states; it does not resolve amendments outside this sample. Printed page is null when no printed pagination was observed. Fixture keys are local labels, not official codes.",
+  "statuses": {
+    "verified": "Original source page checked.",
+    "extracted_unverified": "Normalized from a source row, but the required cross-document identity or meaning still needs verification.",
+    "missing": "Value unavailable in the cited scope or unresolved source evidence.",
+    "ambiguous": "Conflicting or incompletely scoped source evidence."
+  },
+  "documents": {
+    "cgl": {
+      "attachment_id": "c3fk2r0sm9dbklwcso056",
+      "observed_type": "recruitment_notification"
+    },
+    "prev": {
+      "attachment_id": "gjnvt98eggfoneqf0lyh9",
+      "observed_type": "corrigendum"
+    },
+    "corr": {
+      "attachment_id": "1qgrt8kn9kmrgfqlsthek",
+      "observed_type": "revised_corrigendum"
+    },
+    "mts": {
+      "attachment_id": "1p4qbkpmskf689f6a91ru",
+      "observed_type": "recruitment_notification"
+    },
+    "steno": {
+      "attachment_id": "1an20uwxaxnadirjjen79",
+      "observed_type": "recruitment_notification"
+    },
+    "ocr": {
+      "attachment_id": "cwfag4j1hssz46mr3pow2",
+      "observed_type": "recruitment_notification"
+    },
+    "result": {
+      "attachment_id": "u38bpgmxsshhtawguouhs",
+      "observed_type": "tentative_allocation_result"
+    },
+    "vacancy": {
+      "attachment_id": "s3hshug96r25ploqp9h1w",
+      "observed_type": "final_vacancy_statement"
+    },
+    "collision": {
+      "attachment_id": "ewja0e0pb5r4cj11oly14",
+      "observed_type": "result_corrigendum"
+    }
+  },
+  "shared_facts": {
+    "cgl": [
+      {
+        "field": "notice_reference",
+        "value": "HQ-C11018/1/2025-C-1",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "F. No. HQ-C11018/1/2025-C-1"
+        }
+      },
+      {
+        "field": "stated_upload_date",
+        "value": "2025-06-09",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "on 09-06-2025"
+        }
+      },
+      {
+        "field": "application_opens",
+        "value": "2025-06-09",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "09-06-2025 to 04-07-2025"
+        }
+      },
+      {
+        "field": "application_closes",
+        "value": "2025-07-04T23:00",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "04-07-2025 (23:00)"
+        }
+      },
+      {
+        "field": "fee_payment_closes",
+        "value": "2025-07-05T23:00",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "05-07-2025 (23:00)"
+        }
+      },
+      {
+        "field": "general_correction_window",
+        "value": {
+          "start": "2025-07-09",
+          "end": "2025-07-11T23:00"
+        },
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "09-07-2025 to 11-07-2025 (23:00)"
+        }
+      },
+      {
+        "field": "application_portal",
+        "value": "https://ssc.gov.in",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 13,
+          "printed_page": 13,
+          "excerpt": "https://ssc.gov.in or through mySSC mobile application"
+        }
+      },
+      {
+        "field": "standard_fee",
+        "value": {
+          "amount": 100,
+          "currency": "INR"
+        },
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 14,
+          "printed_page": 14,
+          "excerpt": "Fee payable: ₹100/- (Rs one hundred only)."
+        }
+      },
+      {
+        "field": "qualification_cutoff",
+        "value": "2025-08-01",
+        "status": "verified",
+        "evidence": {
+          "document": "cgl",
+          "pdf_page": 12,
+          "printed_page": 12,
+          "excerpt": "must possess Essential qualification as on 01-08-2025"
+        }
+      }
+    ],
+    "mts": [
+      {
+        "field": "application_opens",
+        "value": "2025-06-26",
+        "status": "verified",
+        "evidence": {
+          "document": "mts",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "26-06-2025 to 24-07-2025"
+        }
+      },
+      {
+        "field": "application_closes",
+        "value": "2025-07-24T23:00",
+        "status": "verified",
+        "evidence": {
+          "document": "mts",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "24-07-2025 (23:00 hrs)"
+        }
+      },
+      {
+        "field": "education",
+        "value": "Matriculation or equivalent from recognized board by 2025-08-01",
+        "status": "verified",
+        "evidence": {
+          "document": "mts",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "excerpt": "The candidates must have passed Matriculation Examination or equivalent from a recognized Board as on or before the cut-off date i.e. 01-08-2025."
+        }
+      }
+    ],
+    "steno": [
+      {
+        "field": "application_opens",
+        "value": "2025-06-06",
+        "status": "verified",
+        "evidence": {
+          "document": "steno",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "06.06.2025 to 26.06.2025"
+        }
+      },
+      {
+        "field": "application_closes",
+        "value": "2025-06-26T23:00",
+        "status": "verified",
+        "evidence": {
+          "document": "steno",
+          "pdf_page": 1,
+          "printed_page": 1,
+          "excerpt": "26.06.2025 (23:00 hours)"
+        }
+      },
+      {
+        "field": "education",
+        "value": "12th standard or equivalent from recognized Board or University by 2025-08-01",
+        "status": "verified",
+        "evidence": {
+          "document": "steno",
+          "pdf_page": 11,
+          "printed_page": 11,
+          "excerpt": "from a recognized Board or University as on or before the cut-off date i.e. 01.08.2025."
+        }
+      }
+    ],
+    "ocr": [
+      {
+        "field": "deadline_rule",
+        "value": {
+          "offset": 2,
+          "unit": "months",
+          "anchor": "Employment News advertisement publication"
+        },
+        "status": "verified",
+        "evidence": {
+          "document": "ocr",
+          "pdf_page": 1,
+          "printed_page": null,
+          "excerpt": "within 2 months from the date of publication of the advertisement in Employment News"
+        }
+      },
+      {
+        "field": "application_closes",
+        "value": null,
+        "status": "missing",
+        "evidence": {
+          "document": "ocr",
+          "pdf_page": 1,
+          "printed_page": null,
+          "excerpt": "within 2 months from the date of publication of the advertisement in Employment News"
+        },
+        "note": "Anchor publication date not established from this sampled document."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "key": "cgl-income-tax-inspector",
+      "notice": "cgl",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Inspector of Income Tax",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Inspector of Income CBDT"
+          },
+          "note": "Title wraps to Tax on the next visual line."
+        },
+        {
+          "field": "department",
+          "value": "CBDT",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "CBDT"
+          }
+        },
+        {
+          "field": "post_group",
+          "value": "C",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Group “C”"
+          },
+          "note": "Original row 8. Revised by 26 June corrigendum."
+        },
+        {
+          "field": "post_group",
+          "value": "B",
+          "status": "verified",
+          "evidence": {
+            "document": "corr",
+            "pdf_page": 1,
+            "printed_page": null,
+            "excerpt": "Classification of post- Group “B”"
+          },
+          "note": "Read-as column, §2.1 row 8."
+        },
+        {
+          "field": "post_code",
+          "value": "B15",
+          "status": "extracted_unverified",
+          "evidence": {
+            "document": "vacancy",
+            "pdf_page": 1,
+            "printed_page": null,
+            "excerpt": "B15"
+          },
+          "note": "The vacancy row contains B15. Mapping that observation to the baseline row is a candidate join, not an established source identifier."
+        }
+      ]
+    },
+    {
+      "key": "cgl-section-head",
+      "notice": "cgl",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Section Head",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Section Head"
+          }
+        },
+        {
+          "field": "department",
+          "value": "Director General of Foreign Trade",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Director General of Foreign Trade"
+          }
+        },
+        {
+          "field": "pay_level",
+          "value": 7,
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "2.1 Pay Level-7 (₹ 44900 to 142400)"
+          },
+          "note": "Heading above row 16."
+        },
+        {
+          "field": "pay_level",
+          "value": 6,
+          "status": "verified",
+          "evidence": {
+            "document": "corr",
+            "pdf_page": 2,
+            "printed_page": null,
+            "excerpt": "Pay Level- 6"
+          },
+          "note": "Read-as column for row 16."
+        }
+      ]
+    },
+    {
+      "key": "cgl-statistical-investigator-ii",
+      "notice": "cgl",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Statistical Investigator Grade-II",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 12,
+            "printed_page": 12,
+            "excerpt": "Statistical Investigator Grade-II"
+          }
+        },
+        {
+          "field": "education",
+          "value": "Bachelor’s with Statistics across all parts or all six semesters",
+          "status": "verified",
+          "evidence": {
+            "document": "cgl",
+            "pdf_page": 12,
+            "printed_page": 12,
+            "excerpt": "in Part-I, Part-II and Part-III or in all the six semesters"
+          },
+          "note": "Baseline §8.2.1. Preserve as historical evidence."
+        },
+        {
+          "field": "education",
+          "value": {
+            "degree": "Bachelor",
+            "recognized_institution": true,
+            "one_of": [
+              "Statistics",
+              "Mathematics",
+              "Economics",
+              "Demography",
+              "Population Studies",
+              "Operation Research",
+              "Information Technology",
+              "Computer Science",
+              "Computer Engineering",
+              "Computer Technology",
+              "Computer Application",
+              "Data Science",
+              "Artificial Intelligence"
+            ]
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "corr",
+            "pdf_page": 2,
+            "printed_page": null,
+            "excerpt": "Bachelor degree in Statistics or"
+          },
+          "note": "Read-as column, §8.2.1. Full source passage spans multiple visual lines."
+        }
+      ]
+    },
+    {
+      "key": "mts",
+      "notice": "mts",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Multi-Tasking (Non-Technical) Staff",
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 1,
+            "printed_page": 1,
+            "excerpt": "Multi-Tasking (Non-Technical) Staff"
+          }
+        },
+        {
+          "field": "age_band",
+          "value": {
+            "minimum": 18,
+            "maximum": 25,
+            "as_of": "2025-08-01",
+            "dob_from": "2000-08-02",
+            "dob_through": "2007-08-01"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "18-25 years (i.e. candidates born not before 02.08.2000 and not later than 01.08.2007) for MTS."
+          }
+        },
+        {
+          "field": "age_band",
+          "value": {
+            "minimum": 18,
+            "maximum": 27,
+            "as_of": "2025-08-01",
+            "dob_from": "1998-08-02",
+            "dob_through": "2007-08-01"
+          },
+          "status": "ambiguous",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "and a few posts of MTS in various departments."
+          },
+          "note": "The clause confirms a second band but this sampled clause does not enumerate its MTS departments."
+        },
+        {
+          "field": "vacancies",
+          "value": null,
+          "status": "missing",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Vacancies being collected"
+          },
+          "note": "Original baseline only; not zero."
+        }
+      ]
+    },
+    {
+      "key": "havaldar",
+      "notice": "mts",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Havaldar in CBIC and CBN",
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "Havaldar in CBIC and CBN"
+          }
+        },
+        {
+          "field": "age_band",
+          "value": {
+            "minimum": 18,
+            "maximum": 27,
+            "as_of": "2025-08-01",
+            "dob_from": "1998-08-02",
+            "dob_through": "2007-08-01"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "18-27 years (i.e. candidates born not before 02.08.1998 and not later than 01.08.2007) for Havaldar"
+          }
+        },
+        {
+          "field": "tentative_vacancies",
+          "value": 1075,
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 2,
+            "printed_page": 2,
+            "excerpt": "Havaldar in CBIC and CBN : 1075*"
+          },
+          "note": "Notice links the asterisk to Annexure XVII."
+        },
+        {
+          "field": "physical_test",
+          "value": "PET/PST required for Havaldar",
+          "status": "verified",
+          "evidence": {
+            "document": "mts",
+            "pdf_page": 21,
+            "printed_page": 21,
+            "excerpt": "Physical Standard Test (PST) for the post of Havaldar in CBIC and CBN"
+          }
+        }
+      ]
+    },
+    {
+      "key": "stenographer-c",
+      "notice": "steno",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Stenographer Grade C",
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "Stenographer Grade ‘C’"
+          }
+        },
+        {
+          "field": "age_band",
+          "value": {
+            "minimum": 18,
+            "maximum": 30,
+            "as_of": "2025-08-01",
+            "dob_from": "1995-08-02",
+            "dob_through": "2007-08-01"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "18 to 30 years as on 01.08.2025, i.e., candidates born not before 02.08.1995 and not later than 01.08.2007"
+          }
+        },
+        {
+          "field": "skill_test_wpm",
+          "value": 100,
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 20,
+            "printed_page": 20,
+            "excerpt": "at the speed of 100 words per minute (w.p.m.) for the post of Stenographer Grade ‘C’"
+          }
+        }
+      ]
+    },
+    {
+      "key": "stenographer-d",
+      "notice": "steno",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Stenographer Grade D",
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "Stenographer Grade ‘D’"
+          }
+        },
+        {
+          "field": "age_band",
+          "value": {
+            "minimum": 18,
+            "maximum": 27,
+            "as_of": "2025-08-01",
+            "dob_from": "1998-08-02",
+            "dob_through": "2007-08-01"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "18 to 27 years as on 01.08.2025, i.e., Candidates born not before 02.08.1998 and not later than 01.08.2007"
+          }
+        },
+        {
+          "field": "skill_test_wpm",
+          "value": 80,
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 20,
+            "printed_page": 20,
+            "excerpt": "for the post of Stenographer Grade ‘C’ and 80"
+          },
+          "note": "Continuation on the same page identifies Grade D."
+        },
+        {
+          "field": "employee_relaxation",
+          "value": {
+            "cap": 40,
+            "minimum_service_years": 3,
+            "group": "C",
+            "cutoff_event": "application_closes"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "steno",
+            "pdf_page": 4,
+            "printed_page": 4,
+            "excerpt": "Permissible relaxation in upper age limit for Group ‘C’ posts only"
+          },
+          "note": "Code 10 on the same page adds civilian employment and regular, continuous service."
+        }
+      ]
+    },
+    {
+      "key": "ssc-accounts-officer",
+      "notice": "ocr",
+      "facts": [
+        {
+          "field": "title",
+          "value": "Accounts Officer",
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 3,
+            "printed_page": null,
+            "excerpt": "Accounts Officer"
+          },
+          "note": "Read visually; OCR column loses Accounts from the title."
+        },
+        {
+          "field": "employment_type",
+          "value": "deputation",
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 1,
+            "printed_page": null,
+            "excerpt": "on deputation basis"
+          }
+        },
+        {
+          "field": "vacancies",
+          "value": 4,
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 1,
+            "printed_page": null,
+            "excerpt": "04 (four) ex-Cadre posts"
+          }
+        },
+        {
+          "field": "pay_level",
+          "value": 7,
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 3,
+            "printed_page": null,
+            "excerpt": "Pay Level-7"
+          }
+        },
+        {
+          "field": "maximum_age",
+          "value": {
+            "years": 56,
+            "cutoff_event": "application_closes"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 1,
+            "printed_page": null,
+            "excerpt": "shall not exceed 56 years as on closing date of receipt"
+          }
+        },
+        {
+          "field": "experience",
+          "value": {
+            "years": 5,
+            "area": "Cash, Accounts and Budget work"
+          },
+          "status": "verified",
+          "evidence": {
+            "document": "ocr",
+            "pdf_page": 3,
+            "printed_page": null,
+            "excerpt": "Five years’ experience in Cash, Accounts and Budget work."
+          },
+          "note": "Additional to cadre eligibility and exam/training alternatives in the source table."
+        }
+      ]
+    }
+  ],
+  "amendment_relationships": [
+    {
+      "document": "prev",
+      "amends": "cgl",
+      "status": "verified",
+      "evidence": {
+        "field": "source_reference",
+        "value": "09.06.2025",
+        "status": "verified",
+        "evidence": {
+          "document": "prev",
+          "pdf_page": 1,
+          "printed_page": null,
+          "excerpt": "dated 09.06.2025"
+        }
+      },
+      "note": "The closing paragraph on page 2 instead says 05.06.2025. Preserve the internal discrepancy."
+    },
+    {
+      "document": "corr",
+      "amends": "cgl",
+      "supersedes": "prev",
+      "status": "verified",
+      "evidence": {
+        "field": "superseded_date",
+        "value": "2025-06-25",
+        "status": "verified",
+        "evidence": {
+          "document": "corr",
+          "pdf_page": 2,
+          "printed_page": null,
+          "excerpt": "CGLE 2025 dated 25.06.2025."
+        }
+      },
+      "note": "Corrigendum dated 26 June. No separate general effective date assigned. Other original conditions stated unchanged."
+    },
+    {
+      "document": "corr",
+      "related_fact": {
+        "field": "conditional_option_window",
+        "value": {
+          "opens": "2025-07-05",
+          "closes": "2025-07-08T23:00",
+          "fee_inr": 0,
+          "options": [
+            "27.1",
+            "27.2"
+          ]
+        },
+        "status": "verified",
+        "evidence": {
+          "document": "corr",
+          "pdf_page": 2,
+          "printed_page": null,
+          "excerpt": "08.07.2025 (2300 hours) without payment of any correction fee."
+        },
+        "note": "Only already-submitted applicants who selected NO against the specified options."
+      }
+    }
+  ]
+}

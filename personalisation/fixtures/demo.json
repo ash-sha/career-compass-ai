@@ -1,0 +1,46 @@
+{
+  "description": "Fictional profiles and manually specified expected outcomes for six real TNPSC posts",
+  "at": "2026-12-09T18:00:00+05:30",
+  "source_listing_key": "tnpsc:14/2026",
+  "posts": ["3270", "3273", "3275", "3383", "3857", "3859"],
+  "qualifications": {
+    "civil": {"level":"undergraduate","degree_type":"B.E.","specialisation":"Civil Engineering","status":"completed","completion_date":"2025-06-20","institution_recognised":true},
+    "mechanical": {"level":"undergraduate","degree_type":"B.Tech.","specialisation":"Mechanical Engineering","status":"completed","completion_date":"2024-06-20","institution_recognised":true},
+    "geology": {"level":"undergraduate","degree_type":"B.Sc.","specialisation":"Geology","subjects":["Geology"],"status":"completed","completion_date":"2018-06-20","institution_recognised":true}
+  },
+  "profiles": [
+    {
+      "id":"recent_graduate","profile":{"display_name":"Fictional Civil Graduate","date_of_birth":"2005-07-01","preferences":{"government_types":["state"],"states":["Tamil Nadu"]}},
+      "qualification_keys":["civil"],"potentially_eligible":["3270","3273","3859"]
+    },
+    {
+      "id":"experienced_professional","profile":{"display_name":"Fictional Geology Professional","date_of_birth":"1995-05-30","experience":[{"domain":"Geology","type":"employment","start_date":"2018-07-01","end_date":"2023-07-31"},{"domain":"Geology","type":"employment","start_date":"2023-08-01","status":"ongoing"}]},
+      "qualification_keys":["geology"],"potentially_eligible":["3857"]
+    },
+    {
+      "id":"upper_age_boundary","profile":{"display_name":"Fictional Boundary Applicant","date_of_birth":"1991-07-01"},
+      "qualification_keys":["civil"],"expected_age_status":"UNKNOWN"
+    },
+    {
+      "id":"multiple_qualifications","profile":{"display_name":"Fictional Dual Graduate","date_of_birth":"1997-10-10"},
+      "qualification_keys":["civil","mechanical"],"potentially_eligible":["3270","3273","3275","3383","3859"]
+    },
+    {
+      "id":"missing_education","profile":{"display_name":"Fictional Incomplete Profile","date_of_birth":"2000-05-10"},
+      "qualification_keys":[],"expected_education_status":"UNKNOWN"
+    },
+    {
+      "id":"short_experience","profile":{"display_name":"Fictional Early Career Geologist","date_of_birth":"2000-02-29","experience_complete":true,"experience":[{"domain":"Geology","type":"employment","start_date":"2025-07-01","end_date":"2026-05-31"}]},
+      "qualification_keys":["geology"],"potentially_eligible":["3857"],
+      "synthetic_experience_expected":"FAIL"
+    },
+    {
+      "id":"possible_relaxation","profile":{"display_name":"Fictional Applicant with Possible Relaxation","date_of_birth":"1988-02-20","category":{"label":"BCM","jurisdiction":"tamil_nadu","certified":true}},
+      "qualification_keys":["mechanical"],"expected_age_status":"UNKNOWN"
+    },
+    {
+      "id":"below_minimum","profile":{"display_name":"Fictional Applicant Below Minimum","date_of_birth":"2005-07-02"},
+      "qualification_keys":["civil"],"not_eligible":["3270","3273","3275","3383","3857","3859"],"expected_age_status":"FAIL"
+    }
+  ]
+}

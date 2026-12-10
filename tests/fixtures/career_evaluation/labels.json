@@ -1,0 +1,11 @@
+{
+  "purpose":"Synthetic query: clinical data science, machine learning and research. Labels were authored from responsibilities before any scoring.",
+  "relevant":["data_exact","ml_exact","research_exact","unconventional","description_only","title_only"],
+  "irrelevant":["administrative","physical_research","incidental","unrelated_qualification","misleading_title","unknown"],
+  "preferences":{
+    "titles":["Data Scientist","Data Analyst","Machine Learning Engineer","Research Fellow","Research Scientist"],
+    "skills":["Python","SQL"],"research_interests":["natural language processing","clinical data","machine learning"],
+    "interest_description":"Use machine learning, statistical modelling and natural language processing to study clinical outcomes and patient data with Python and SQL.",
+    "qualifications":["MSc"],"experience":["Three years"],"locations":["London","Cambridge"]
+  }
+}
